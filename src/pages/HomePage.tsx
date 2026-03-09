@@ -1,0 +1,20 @@
+import React from 'react';
+import { mockPackages } from '../data/mockData';
+import HeroSection from '../components/home/HeroSection';
+import FeaturedPackages from '../components/home/FeaturedPackages';
+import WhyChooseUs from '../components/home/WhyChooseUs';
+import Testimonials from '../components/home/Testimonials';
+import MainLayout from './layouts/MainLayout';
+
+const HomePage: React.FC = () => {
+  return (
+    <MainLayout>
+      <HeroSection />
+      <FeaturedPackages packages={mockPackages} />
+      <WhyChooseUs />
+      <Testimonials />
+    </MainLayout>
+  );
+};
+
+export default HomePage;
